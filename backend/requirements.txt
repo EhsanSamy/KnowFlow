@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+pymupdf
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+chromadb
+pytest

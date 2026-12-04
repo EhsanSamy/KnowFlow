@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+data/uploads/*
+data/chroma/
+data/parents/
+data/app.db
+!data/uploads/.gitkeep
